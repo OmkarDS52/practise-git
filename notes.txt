@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 "Practise file here, updated file" 
 "changes on branch feature 1"
+=======
+"Practise file here" 
+>>>>>>> parent of b600211 (commiting file notes.txt)
+"new line"
